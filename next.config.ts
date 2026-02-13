@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  /* This is the crucial part */
+  serverExternalPackages: ["pdf-parse"],
 };
 
 export default nextConfig;
